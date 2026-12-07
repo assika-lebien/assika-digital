@@ -97,6 +97,20 @@
 <footer>
   <p>© 2026 ASSIKA DIGITAL - Tous droits réservés.</p>
 </footer>
+<section style="background:#f0f6ff; padding:30px; text-align:center; border-radius:12px; margin:20px;">
+  <h2 style="color:#0756b3;">Votre partenaire pour réussir dans le numérique !</h2>
 
+  <p>ASSIKA DIGITAL accompagne les particuliers, entrepreneurs et entreprises dans leur transformation digitale.</p>
+
+  <h3 style="color:#0756b3;">Nos services</h3>
+
+  <p>🌐 Création de sites web professionnels</p>
+  <p>🎨 Création de logos et visuels publicitaires</p>
+  <p>📱 Présence en ligne et réseaux sociaux</p>
+  <p>📢 Communication digitale</p>
+
+  <h3>Vous avez un projet ?</h3>
+  <p>Contactez-nous sur WhatsApp pour donner vie à vos idées !</p>
+</section>
 </body>
 </html>
